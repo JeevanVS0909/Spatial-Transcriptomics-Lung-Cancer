@@ -1,0 +1,2 @@
+docker run --rm -it -v "C:\Users\varsh\OneDrive\Desktop\ST - Lung Cancer:/app" -w /app lung conda run -n lung python star_pipeline.py
+

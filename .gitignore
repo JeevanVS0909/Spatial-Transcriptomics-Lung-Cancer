@@ -1,0 +1,45 @@
+# Python / Pip
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+
+# Conda / environment
+.env/
+.venv/
+*.yml
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.RDataTmp*
+*.Ruserdata
+
+# STAR / alignment outputs
+_STARtmp/
+*.Log.out
+*.Log.progress.out
+*.bam
+*.bai
+
+# Input / raw FASTQ & matrices
+Input/data/*.fastq
+Input/data/*.fastq.gz
+Input/filtered_feature_bc_matrix
+
+# Output / figures / intermediate files
+output/*.h5ad
+
+# Reference genomes / indices
+reference/*
+
+# Docker / system files
+*.log
+*.tmp
+.DS_Store
+*.swp
+*.zip
+*.tar.gz
